@@ -1,4 +1,4 @@
-# Hi there 👋 I'm [Your Name]
+# Hi there 👋 I'm Sathish Sampathirao
 
 I'm a Software Engineer with **9+ years of experience** building high-performance system software, embedded applications, and device drivers. My expertise spans **C, C++, Python**, and low-level systems programming across Windows, Linux, and embedded platforms.
 
